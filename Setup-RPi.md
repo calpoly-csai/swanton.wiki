@@ -1,7 +1,7 @@
 **Add to /boot/config.txt**
 
-Adds the VoiceHat sound card driver to the RPi.
+Adds the VoiceHat sound card driver to the RPi:
 
-dtoverlay=i2s-mmap
+_dtoverlay=i2s-mmap_
 
-dtoverlay=googlevoicehat-soundcard
+_dtoverlay=googlevoicehat-soundcard_
