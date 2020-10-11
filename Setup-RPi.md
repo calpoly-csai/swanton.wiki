@@ -6,7 +6,8 @@ _dtoverlay=i2s-mmap_
 
 _dtoverlay=googlevoicehat-soundcard_
 
-** Setup PyAudio on RPi **
+**Setup PyAudio on RPi**
+
 ```bash
 $ sudo apt-get install git
 
