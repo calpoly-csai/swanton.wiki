@@ -1,9 +1,9 @@
 When the user asks the voice assistant a question, the voice assistant must provide an audio response to answer the question. The audio responses are pre-generated using Google Cloud Platform Text-To-Speech API and stored for future use. A JSON is also generated to map answer strings to audio file names. This approach is used since the answerable questions are static (do not change & require database look-ups) and the voice assistant does not have internet access.
 
-# Generating Audio Responses #
+## Generating Audio Responses ##
 When new QA pairs are generated and used to train the Rasa model, these changes must be made for the audio responses as well. This section highlights the setup and execution to generate the files needed for audio responses.
 
-## Prerequisites ##
+### Prerequisites ###
 Access to Google Cloud Platform's Text-To-Speech is required to run this program. To find out how to set up an account, you can find information on the [Google Cloud Platform Text-To-Speech](https://cloud.google.com/text-to-speech) site.
 
 In order to generate the audio correctly, the following CSVs are required:
@@ -16,7 +16,7 @@ In actuality, any CSV files can be used as long as they are formatted correctly.
 - If the "Type" column contains the word "Generic", it must follow the "Type" "GENNAME" which defines the following "GENERIC" details as the generic type "GENNAME".
 - Note that the program strips the first row of the CSV (the "Fields" row).
 
-## Run Speech Generator ##
+### Run Speech Generator ###
 To generate the response audio, the user is required to provide a path to the Google authentication JSON and a list of CSVs correctly formatted which contains strings of the audio to be generated. 
 
 ```
