@@ -1,4 +1,3 @@
-# Question Answering #
 When the user asks the voice assistant a question, the voice assistant must provide an audio response to answer the question. The audio responses are pre-generated using Google Cloud Platform Text-To-Speech API and stored for future use. A JSON is also generated to map answer strings to audio file names. This approach is used since the answerable questions are static (do not change & require database look-ups) and the voice assistant does not have internet access.
 
 # Generating Audio Responses #
