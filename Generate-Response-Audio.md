@@ -23,11 +23,13 @@ To generate the response audio, the user is required to provide a path to the Go
 python Speech_Generator.py --json /path/to/auth.json --csv utter.csv stories.csv misc.csv
 ```
 
-Optional arguments include the accent of the speaker and the speakers voice. Sample voices and accents with their naming conventions can be found [here](https://cloud.google.com/text-to-speech/docs/voices).
+Optional arguments include the accent of the speaker and the speakers voice. Sample voices and accents with their naming conventions can be found on the [Supported voices and languages](https://cloud.google.com/text-to-speech/docs/voices) table. 
 
 ```
 python Speech_Generator.py --json /path/to/auth.json --csv utter.csv stories.csv misc.csv --accent US --speaker B
 ```
+
+The correct accent and speaker names can be found on the "Voice name" column of the aforementioned table. If we observe the "en-AU-Wavenet-C" voice name, the accent would be "AU" and the speaker name would be "C". Each voice has sample audio of the speaker's voice. All voices used are "Wavenet" generated and not "Standard" since "Wavenet" sounds more natural.
 
 Audio files will be stored in the "response_data" directory with the JSON to map answer strings to audio files. The JSON also contains the different types of generic responses and the list of words for each generic response.
 
