@@ -16,6 +16,14 @@ Please refer to the Generating Training Data section to obtain the datasets need
 rasa train
 ```
 
+5. You can test your trained model by running the following command:
+
+```bash
+rasa shell
+```
+
+Rasa will load up your most recently trained model and allow you to interact with it.
+
 # Generating Training Data #
 The following steps will walk you through the process of generating the data needed to train a Rasa Core model to be used for our current system. In addition, if you are looking to port this onto a Raspberry Pi to utilize the voice assistant, you will need to follow the "Speech Generator" steps as well which can be found [here](https://github.com/calpoly-csai/swanton/wiki/Generate-Response-Audio).
 
