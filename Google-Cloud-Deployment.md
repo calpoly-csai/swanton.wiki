@@ -20,3 +20,12 @@ NGINX also serves compiled react code from `/var/www/html`. Right now, this is u
 
 ## flask
 Flask is a python module for running a webserver. We use this for handling feedback from the webUI, and pushing it to a google spreadsheet.
+
+
+# Updating code on Google Cloud
+
+## Chatbot Code
+Clone the [chatbot](https://github.com/calpoly-csai/swanton-chat-bot), and run `npm install`. Then run `npm run build`, then run `cp ./build/ /var/www/html`. The chatbot site will now be updated, no need to restart anything. You may need to reload without cache (ctrl+shift+r / cmd + shift + r) to clear your browser cache.
+
+## Rasa/backend code
+Navigate to /root/swanton/, run `git pull`, then reboot the server.
