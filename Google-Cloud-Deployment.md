@@ -13,6 +13,8 @@ Rasa contains the main logic for answering questions. This uses [Rasa](https://g
 ## NGINX
 NGINX handles incoming requests from the internet, and routes them to the correct container. It redirects http requests to https, and handles authentication with letsencrypt for SSL certificate renewal. Its configuration lives [here](https://github.com/calpoly-csai/swanton/tree/master/rasa-1.x/nginx-conf).
 
+NGINX also serves compiled react code from `/var/www/html`. Right now, this is updated manually; builds from the chatbot are manually executed, and the compiled js/html/css is copied there.
+
 ## cerbot
 [Certbot](https://github.com/certbot/certbot) is made by the EFF, and handles requesting/updating certificates from letsencrypt. Letsencrypt is a non-profit offering free SSL certificates, and is used by a ton of projects.
 
